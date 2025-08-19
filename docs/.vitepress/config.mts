@@ -1,0 +1,51 @@
+import { defineConfig } from "vitepress";
+
+// https://vitepress.dev/reference/site-config
+export default defineConfig({
+  base: "/general_element_component/",
+  title: "general_component",
+  description: "element-plus组件的form跟table进行二次封装，支持json配置",
+  themeConfig: {
+    logo: "/logo.webp",
+    nav: [
+      { text: "首页", link: "/" },
+      { text: "组件", link: "/examples/JsonForm" },
+    ],
+    sidebar: [
+      {
+        text: "组件",
+        items: [
+          { text: "JsonForm", link: "/examples/JsonForm" },
+          { text: "QueryTable", link: "/examples/QueryTable" },
+        ],
+      },
+    ],
+    socialLinks: [
+      {
+        icon: "github",
+        link: "https://github.com/WangXueLinA/general_element_component",
+      },
+    ],
+    lastUpdated: {
+      text: "最后更新于",
+      formatOptions: {
+        dateStyle: "short",
+        timeStyle: "medium",
+      },
+    },
+    footer: {
+      message: "Released under the MIT License.",
+      copyright: "Copyright © 学麟",
+    },
+    search: {
+      provider: "local",
+    },
+    docFooter: {
+      prev: "上一页",
+      next: "下一页",
+    },
+  },
+  markdown: {
+    lineNumbers: true,
+  },
+});
